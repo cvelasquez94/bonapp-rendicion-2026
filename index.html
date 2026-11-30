@@ -129,7 +129,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
       <div>
         <span class="muted small">App iOS</span>
         <span class="value">En mi cuenta</span>
-        <span class="muted small">1.5.12 (1) en revisión de Apple</span>
+        <span class="muted small">1.5.12 (2), con el arreglo para iOS 27</span>
       </div>
     </div>
   </section>
@@ -179,15 +179,19 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
       <li><time>5 nov 17:15</time><span>macOS y Xcode actualizados a 27.2.</span></li>
       <li><time>5 nov 18:09</time><span>Build subido a App Store Connect, después de corregir dos incompatibilidades de compilación con Xcode 27.</span></li>
       <li><time>5 nov 18:19</time><span>Invitación de TestFlight enviada. Versión 1.5.12 probada y creada en App Store Connect.</span></li>
+      <li><time>10 nov</time><span class="bad">Un tester con iOS 27.2 reporta que la app se cierra al abrirla.</span></li>
+      <li><time>14 nov 13:34</time><span>Arreglo del ciclo de vida de la app para iOS 27 y build 1.5.12 (2) subido a App Store Connect.</span></li>
+      <li><time>19 nov</time><span>Cambios de iOS integrados en <code>develop</code> (PR #38), junto con Android 1.5.12.</span></li>
     </ol>
     <h3>Estado</h3>
     <ul class="checks">
       <li><span class="pill ok">Hecho</span><span>App transferida a mi cuenta.</span></li>
       <li><span class="pill ok">Hecho</span><span>Build firmado con la cuenta nueva y disponible en TestFlight.</span></li>
-      <li><span class="pill ok">Hecho</span><span>Cambios del proyecto subidos a la rama <code>iosAccountTransfer</code>.</span></li>
-      <li><span class="pill ok">Hecho</span><span>Notificaciones push probadas por TestFlight con la cuenta nueva.</span></li>
+      <li><span class="pill ok">Hecho</span><span>Cambios integrados en <code>develop</code> (PR #38).</span></li>
+      <li><span class="pill ok">Hecho</span><span>Notificaciones push y deep links probados con la cuenta nueva.</span></li>
       <li><span class="pill ok">Hecho</span><span>Clasificación por edades completada y versión 1.5.12 enviada a revisión de Apple.</span></li>
-      <li><span class="pill wait">Pendiente</span><span>Aprobación de Apple para su distribución en App Store.</span></li>
+      <li><span class="pill ok">Hecho</span><span>Cierre al abrir en iOS 27 corregido en el build 1.5.12 (2).</span></li>
+      <li><span class="pill wait">Pendiente</span><span>Publicación en App Store de la 1.5.12 con el build (2).</span></li>
     </ul>
   </section>
 
@@ -200,7 +204,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
     <dl class="facts">
       <div><dt>4</dt><dd>comandos, uno por fase</dd></div>
       <div><dt>10</dt><dd>principios del proyecto</dd></div>
-      <div><dt>1.031</dt><dd>errores de tipos existentes, medidos en 106 archivos para que no crezcan</dd></div>
+      <div><dt>989</dt><dd>errores de tipos existentes, medidos en 103 archivos para que no crezcan</dd></div>
     </dl>
     <ul class="parts">
       <li>Carpeta <code>specs/</code> con plantillas, reglas del flujo y la constitución del proyecto.</li>
@@ -211,7 +215,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
     </ul>
     <ul class="checks">
       <li><span class="pill ok">Hecho</span><span>Harness creado el 28 oct en la rama <code>sddHarness</code> (18 archivos, 745 líneas nuevas).</span></li>
-      <li><span class="pill wait">Pendiente</span><span>Subir la rama al repositorio e integrarla, porque hoy solo está en mi equipo.</span></li>
+      <li><span class="pill ok">Hecho</span><span>Integrado en <code>develop</code> el 30 nov (PR #39), con el control de tipos medido sobre el código actual.</span></li>
     </ul>
   </section>
 
@@ -269,7 +273,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
   </section>
 
   <footer class="muted small">
-    <p>Fuentes: historial de git de Bon-App, archivos de build locales, avisos y comprobantes de Apple, Google, Render y SSL Dragon. Actualizado el 6 nov 2026.</p>
+    <p>Fuentes: historial de git de Bon-App, archivos de build locales, avisos y comprobantes de Apple, Google, Render y SSL Dragon. Actualizado el 30 nov 2026.</p>
   </footer>
 </main>
 
