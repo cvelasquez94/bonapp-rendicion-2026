@@ -109,9 +109,9 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
 
 <main class="page">
   <header class="head">
-    <span class="eyebrow">Informe de trabajo · 5 sep – 6 nov 2026</span>
+    <span class="eyebrow">Informe de trabajo · 5 sep – 30 nov 2026</span>
     <h1>Rendición BonApp</h1>
-    <p class="muted">Carlos Velasquez. Trabajo de los últimos dos meses y gastos que pagué para sostener la app.</p>
+    <p class="muted">Carlos Velasquez. Trabajo de septiembre a noviembre y gastos que pagué para sostener la app.</p>
   </header>
 
   <section aria-label="Resumen">
@@ -129,7 +129,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
       <div>
         <span class="muted small">App iOS</span>
         <span class="value">En mi cuenta</span>
-        <span class="muted small">1.5.12 (2), con el arreglo para iOS 27</span>
+        <span class="muted small">1.5.12 (2) en producción</span>
       </div>
     </div>
   </section>
@@ -191,7 +191,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; }
       <li><span class="pill ok">Hecho</span><span>Notificaciones push y deep links probados con la cuenta nueva.</span></li>
       <li><span class="pill ok">Hecho</span><span>Clasificación por edades completada y versión 1.5.12 enviada a revisión de Apple.</span></li>
       <li><span class="pill ok">Hecho</span><span>Cierre al abrir en iOS 27 corregido en el build 1.5.12 (2).</span></li>
-      <li><span class="pill wait">Pendiente</span><span>Publicación en App Store de la 1.5.12 con el build (2).</span></li>
+      <li><span class="pill ok">Hecho</span><span>Versión 1.5.12 en producción en App Store y Google Play.</span></li>
     </ul>
   </section>
 
@@ -291,13 +291,20 @@ const HORAS = [
     { tarea: "CI/CD: el proyecto no tiene", ref: "8 h", horas: 0 },
     { tarea: "Prueba en TestFlight y preparación de la versión", ref: "8 h", horas: 4 }
   ] },
-  { frente: "Harness del proyecto (28 oct)", items: [
+  { frente: "Fix de iOS 27 y release 1.5.12 (10 – 19 nov)", items: [
+    { tarea: "Análisis del crash de iOS 27 y arreglo del ciclo de vida de la app", ref: "No incluido", horas: 4 },
+    { tarea: "Build 1.5.12 (2), subida y reemplazo del build en revisión", ref: "No incluido", horas: 2 },
+    { tarea: "Revisión de PRs y unificación de ramas en develop (#37, #38)", ref: "No incluido", horas: 2 },
+    { tarea: "Publicación de la 1.5.12 en App Store y Google Play", ref: "No incluido", horas: 1 }
+  ] },
+  { frente: "Harness del proyecto (28 oct – 30 nov)", items: [
     { tarea: "Diagnóstico del repo y reglas del proyecto", ref: "Parte de 30 h", horas: 4 },
     { tarea: "Flujo de specs, plantillas y comandos", ref: "Parte de 50 h", horas: 4 },
-    { tarea: "Control de tipos y hook de verificación", ref: "Parte de 50 h", horas: 4 }
+    { tarea: "Control de tipos y hook de verificación", ref: "Parte de 50 h", horas: 4 },
+    { tarea: "Integración en develop: rebase, CLAUDE.md, baseline y spec 001 (#39, #40)", ref: "Parte de 50 h", horas: 3 }
   ] },
   { frente: "Liderazgo técnico, rol aprobado (sep – nov)", aprobado: true, items: [
-    { tarea: "Reuniones con Fernando, prioridades y decisiones técnicas", ref: "15 h por mes", horas: 30 }
+    { tarea: "Reuniones con Fernando, prioridades y decisiones técnicas", ref: "15 h por mes", horas: 45 }
   ] }
 ];
 const GASTOS = [
